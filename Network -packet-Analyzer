@@ -1,0 +1,61 @@
+# 🌐 Network Packet Analyzer (Python)
+
+⚠️ Disclaimer:
+This project is developed strictly for educational and cybersecurity learning purposes. 
+Use this tool only on networks where you have proper authorization. 
+Unauthorized packet sniffing may be illegal.
+
+---
+
+## 📌 Project Overview
+
+This project is a basic network packet analyzer (packet sniffer) 
+built in Python that captures and analyzes network traffic.
+
+It extracts and displays important packet information such as:
+
+- Source IP address
+- Destination IP address
+- Protocol type (TCP/UDP/ICMP)
+- Payload data (basic inspection)
+
+The goal of this project is to understand how network monitoring works 
+and how cybersecurity professionals analyze traffic.
+
+---
+
+## 🔍 Features
+
+✔ Capture live network packets  
+✔ Display source and destination IP addresses  
+✔ Identify protocol types (TCP, UDP, ICMP)  
+✔ Basic payload data analysis  
+✔ Beginner-friendly cybersecurity project  
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- socket library
+- struct library
+- scapy (if used)
+
+---
+
+## ▶️ How It Works
+
+The program:
+
+1️⃣ Captures raw packets from the network interface  
+2️⃣ Extracts IP header information  
+3️⃣ Identifies protocol type  
+4️⃣ Displays packet details in the terminal  
+
+---
+
+## 📦 Installation & Setup
+
+1️⃣ Install Python  
+
+2️⃣ (If using Scapy)
